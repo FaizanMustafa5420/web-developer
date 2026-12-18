@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    
+    <div class="navbar">
+        <div class="nav-left">
+            <div class="spot-img">
+                <i class="fa-brands fa-spotify"></i>
+            </div>
+            <div class="home-img">
+                <i class="fa-solid fa-house"></i>
+            </div>
+          <div class="search-box">
+    <div class="glass">
+        <i class="fa-brands fa-sistrix" aria-hidden="true"></i>
+    </div>
+    <input
+        id="searchInput"
+        type="text"
+        placeholder="What do you want to play?"
+        autocomplete="off"
+        aria-label="Search songs or artists"
+    >
+    <button type="button" id="clearSearchBtn" class="clear-search-btn" aria-label="Clear search" hidden>×</button>
+    <div class="folder">
+        <div class="divider"></div>
+        <i class="fa-regular fa-folder-open" aria-hidden="true"></i>
+    </div>
+
+    <div id="searchHints" class="search-hints" role="listbox" aria-label="Search suggestions" hidden></div>
+</div>
+
+        </div>
+        <div class="nav-center">
+
+        </div>
+        <div class="nav-right">
+            <div class="navLinks">
+                <ul>
+                    <a href="">Premium</a>
+                    <a href="">Support</a>
+                    <a href="">Download</a>
+                    <i class="fa-regular fa-circle-down"></i>
+                    <a href="">InstallApp</a>
+                   <a href="signup.html" id="signupLink">Sign up</a>
+                </ul>
+                <button type="button" id="loginBtn">Log in</button>
+            </div>
+            <div class="menu">
+                <i class="fa-solid fa-bars hamburger"></i>
+            </div>
+
+
+        </div>
+    </div>
+    <div class="main">
+        <div class="sidebar">
+            <div class="nav">
+                <h4>Your Library</h4>
+                <button class="badge">
+                    <i class="fa-solid fa-plus"></i>
+                    <span>Create </span>
+                </button>
+            </div>
+            <div class="lib-box">
+                <div class="box">
+                    <p class="box1">Create your first playlist</p>
+                    <p class="box2">It's easy, we'll help you</p>
+                    <button class="badge-b">Create playlist</button>
+                </div>
+                <div class="box">
+                    <p class="box1">Let's find some podcasts to follow</p>
+                    <p class="box2">We'll keep you updated on new episodes</p>
+                    <button class="badge-b">Browse podcasts</button>
+                </div>
+            </div>
+            <footer>
+                <div class="content-foot">
+                    <ul>
+                        <li>Legal</li>
+                        <li>Safety&PrivacyCenter</li>
+                        <li>Privacy Policy</li>
+                        <li>Cookies</li>
+                        <br>
+                        <li>About Ads</li>
+                        <li>Accessibility</li>
+                    </ul>
+                    <span class="cookie-text">Cookies</span>
+                    <br>
+                    <button class="english">
+                        <i class="fa-solid fa-globe"></i>
+                        English
+                    </button>
+                </div>
+            </footer>
+        </div>
+        <div class="main-content">
+            <h1>Trending songs</h1>
+            <div class="cardContainer">
+                <div class="card" data-src="songs/Ashke.mp3">
+                    <div class="play">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="24" cy="24" r="24" fill="#1ED760" />
+                            <path
+                                d="M18.5 15.2C18.5 14.4 19.4 13.9 20.1 14.3L34.2 23.1C34.9 23.5 34.9 24.5 34.2 24.9L20.1 33.7C19.4 34.1 18.5 33.6 18.5 32.8V15.2Z"
+                                fill="#000000" />
+                        </svg>
+                    </div>
+                    <img src="https://i.scdn.co/image/ab67616d00001e02eb7fb9d70260e95cb38bf214" alt="">
+                    <h2>Ashke</h2>
+                    <div class="cardLinks">
+                        <a href="">Karan Aujla</a>
+                    </div>
+                </div>
+                <div class="card" data-src="songs/Pal Vi Na.mp3">
+                    <div class="play">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="24" cy="24" r="24" fill="#1ED760" />
+                            <path
+                                d="M18.5 15.2C18.5 14.4 19.4 13.9 20.1 14.3L34.2 23.1C34.9 23.5 34.9 24.5 34.2 24.9L20.1 33.7C19.4 34.1 18.5 33.6 18.5 32.8V15.2Z"
+                                fill="#000000" />
+                        </svg>
+                    </div>
+                    <img src="assets/unnamed.jpg" alt="">
+                    <h2>Pal Vi Na</h2>
+                    <div class="cardLinks">
+                        <a href="">Amrinder Gill</a>
+
+                    </div>
+                </div>
+                <div class="card" data-src="songs/Trance of OMI.mp3">
+                    <div class="play">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="24" cy="24" r="24" fill="#1ED760" />
+                            <path
+                                d="M18.5 15.2C18.5 14.4 19.4 13.9 20.1 14.3L34.2 23.1C34.9 23.5 34.9 24.5 34.2 24.9L20.1 33.7C19.4 34.1 18.5 33.6 18.5 32.8V15.2Z"
+                                fill="#000000" />
+                        </svg>
+                    </div>
+                    <img src="assets/hqdefault.jpg" alt="">
+                    <h2>Trance of OMI </h2>
+                    <div class="cardLinks">
+                        <a href="">Sruti Ranjani</a>
+
+                    </div>
+                </div>
+                <div class="card" data-src="songs/Kaash.mp3">
+                    <div class="play">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="24" cy="24" r="24" fill="#1ED760" />
+                            <path
+                                d="M18.5 15.2C18.5 14.4 19.4 13.9 20.1 14.3L34.2 23.1C34.9 23.5 34.9 24.5 34.2 24.9L20.1 33.7C19.4 34.1 18.5 33.6 18.5 32.8V15.2Z"
+                                fill="#000000" />
+                        </svg>
+                    </div>
+                    <img src="assets/hqdefault (1).jpg" alt="">
+                    <h2>Kash Tu Mera Na </h2>
+                    <div class="cardLinks">
+                        <a href="">B praak</a>
+                    </div>
+                </div>
+                <div class="card" data-src="songs/Together.mp3">
+                    <div class="play">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="24" cy="24" r="24" fill="#1ED760" />
+                            <path
+                                d="M18.5 15.2C18.5 14.4 19.4 13.9 20.1 14.3L34.2 23.1C34.9 23.5 34.9 24.5 34.2 24.9L20.1 33.7C19.4 34.1 18.5 33.6 18.5 32.8V15.2Z"
+                                fill="#000000" />
+                        </svg>
+                    </div>
+                    <img src="assets/hq720.jpg" alt="">
+                    <h2>Together</h2>
+                    <div class="cardLinks">
+                        <a href=""> Nirvair Pannu</a>
+                    </div>
+                </div>
+
+            </div>
+            <div id="noResultsMsg" class="no-results" role="status" aria-live="polite" hidden>
+    <p>No result found</p>
+</div>
+
+            <div class="music-playlist">
+                <div class="playbar">
+                    <i class="fa-solid fa-backward-step"></i>
+                    <i class="fa-solid fa-circle-play"></i>
+                    <i class="fa-solid fa-forward-step"></i>
+                </div>
+                
+                <div class="seekbar">
+                    <div class="circle"></div>
+                </div>
+                <div class="time-duration">
+                    
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+    <script src="main.js"></script>
+</body>
+
+</html>
